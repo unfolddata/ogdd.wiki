@@ -44,6 +44,7 @@ One row for every year and key insight outcome
 
 | Field | Type | Foreign Key | Required | Description | Example |
 |--|--|--|--|--|--|
+| id | number | no | yes | row id | `1` | 
 | date | Date (format TBD) | no | yes | date of the survey, possible formats yyyy, yyyymm, yyyymmdd | `20180801` |
 | indicator_id | string | yes | yes | insight reference | `insight1` | 
 | value | number | no | yes | a percentage outcome for specific insight | `90` |
