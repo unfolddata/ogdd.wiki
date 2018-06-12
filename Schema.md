@@ -26,6 +26,8 @@ One row for every subject and year with subjects being government agencies, all 
 | assets_nzgoal | number | no | no | number of assets using NZGOAL at time of survey - all of government only | `1234` |
 | assets_api | number | no | no | number of assets with API at time of survey - all of government only | `1234` |
 
+***
+
 ### Table 'Subjects'
 
 One row for every subject of interest with subjects being government agencies, all of government or potentially also sectors of agencies. Referenced from Outcomes table.
@@ -34,6 +36,8 @@ One row for every subject of interest with subjects being government agencies, a
 |--|--|--|--|--|
 | id | string | yes | the subject id | `aog` |
 | title | string | yes | the subject title | `All of Government` |
+
+***
 
 ### Table 'Indicators'
 
@@ -45,6 +49,8 @@ One row for every outcome indicator. Implicitly referenced from Outcomes table c
 | title | string | yes | the indicator title | `Data Management Processes` |
 | description | string | yes | the indicator description | `Identifies the key business processes that underpin data ...` |
 | indicator_id | string | no | sub-indicator, e.g the focus area indicator an insight indicator belongs to | `fa1` |
+
+***
 
 ### Table 'Insights'
 
