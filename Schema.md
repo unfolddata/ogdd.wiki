@@ -4,8 +4,8 @@ One row for every subject and year with subjects being government agencies, all 
 
 | Field | Type | Foreign Key | Required | Description | Example |
 |--|--|--|--|--|--|
-| date | Date (format TBD) | yes | yes | date of the survey, possible formats yyyy, yyyymm, yyyymmdd | `20180801` |
-| subject_id | text | no | yes | the government entity or sector | `aog` |
+| date | Date (format TBD) | no | yes | date of the survey, possible formats yyyy, yyyymm, yyyymmdd | `20180801` |
+| subject_id | text | yes | yes | the government entity or sector | `aog` |
 | indicator_fa_1 | number | no | yes | focus area 1 outcome in percentage | `30` | 
 | indicator_fa_2 | number | no | yes | focus area 2 outcome in percentage | `30` |
 | indicator_fa_3 | number | no | yes | focus area 3 outcome in percentage | `30` |
@@ -49,6 +49,7 @@ One row for every outcome indicator. Implicitly referenced from Outcomes table c
 | title | string | yes | the indicator title | `Data Management Processes` |
 | description | string | yes | the indicator description | `Identifies the key business processes that underpin data ...` |
 | indicator_id | string | no | sub-indicator, e.g the focus area indicator an insight indicator belongs to | `fa1` |
+| type | string | no | type of indicator - one of percentage, absolute, qualitative (TBD) | `percentage` |
 
 ***
 
