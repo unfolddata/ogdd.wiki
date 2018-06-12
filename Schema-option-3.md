@@ -1,3 +1,5 @@
+Alternative schema where each row of the Outcomes table only has one value (vertical table) and an additional Surveys table allows storing survey-dependent data. While it would again be somewhat harder to maintain (multiple rows for each subject and survey), this schema is more flexible as additional survey information (eg commentary) can be introduced in the future without having to change the schema.
+
 ![](https://docs.google.com/drawings/d/e/2PACX-1vQOHc7OQ4PPErTzIgPLCM29kUUUjxw61v-x7jC-3jwGGFfDBBkjQ0Fo6EGEzAtQADVn_1m43medutj1/pub?w=1074&h=858)
 
 For example tables and content see https://docs.google.com/spreadsheets/d/1IoUEMMHAtzLwTBp6px-Dk1Op_4MjxaeDFaiWiWCd09g/edit?usp=sharing
