@@ -1,4 +1,6 @@
-Schema based on June 11 meeting. Data for components 1-4 is stored in Outcomes table with one row for each subject (e.g. all of government or specific agency) and survey date where each row contains multiple data points (crosstab table). Data for component 5 is stored in Insights table. In order to allow naming each insight we suggest to regard store insights together with focus area and other variables in the Indicators table. While the Insights table explicitly references the indicator, the Outcomes table has distinct columns implicitly referring to indicators.
+Schema based on June 11 meeting. Data for components 1-4 is stored in Outcomes table with one row for each subject (e.g. all of government or specific agency) and survey date where each row contains multiple data points (crosstab table). Data for component 5 is stored in Insights table. 
+
+In order to allow naming each insight we suggest to store insights together with focus area and other variables in the Indicators table. While the Insights table explicitly references the indicator, the Outcomes table has distinct columns implicitly referring to indicators.
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vRDeBDgndWik9blXcnZV8XfYZ31p9gFrOW8jlHrU18GHr59uuKm81Ol1_PaZSItzxhnPstdsq0NewEp/pub?w=1101&h=883)
 
