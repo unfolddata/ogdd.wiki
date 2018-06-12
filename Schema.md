@@ -25,8 +25,8 @@ One row for every subject and year with subjects being government agencies, all 
 | indicator_availability_9 | number | no | no | question 2/option 1 outcome in percentage 'Our own API service' | `11` |
 | agencies_total | number | no | no | number of participating government agencies | `22` |
 | assets_total | number | no | no | total number of assets in data.govt.nz at time of survey - all of government only | `12345` |
-| assets_nzgoal | number | no | no | number of assets using NZGOAL at time of survey - all of government only | `1234` |
-| assets_api | number | no | no | number of assets with API at time of survey - all of government only | `1234` |
+| assets_nzgoal | number | no | no | number (or percentage) of assets using NZGOAL at time of survey - all of government only | `1234` |
+| assets_api | number | no | no | number (or percentage) of assets with API at time of survey - all of government only | `1234` |
 
 ***
 
