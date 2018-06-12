@@ -1,3 +1,5 @@
+https://docs.google.com/drawings/d/e/2PACX-1vQOKgIMwJ6sw9N4BTnQ3baF2norgqNptnjfk1macHbLiAGQP6fjoo9ec7JK3b9Ol-nPfdkm3Hcr3o5f/pub?w=1126&h=615
+
 For example tables and content see https://docs.google.com/spreadsheets/d/1IoUEMMHAtzLwTBp6px-Dk1Op_4MjxaeDFaiWiWCd09g/edit?usp=sharing
 
 ### Table 'Outcomes'
