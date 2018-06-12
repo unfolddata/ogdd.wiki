@@ -1,4 +1,4 @@
-![](https://docs.google.com/drawings/d/e/2PACX-1vQOHc7OQ4PPErTzIgPLCM29kUUUjxw61v-x7jC-3jwGGFfDBBkjQ0Fo6EGEzAtQADVn_1m43medutj1/pub?w=1074&h=858)
+![](https://docs.google.com/drawings/d/e/2PACX-1vRDeBDgndWik9blXcnZV8XfYZ31p9gFrOW8jlHrU18GHr59uuKm81Ol1_PaZSItzxhnPstdsq0NewEp/pub?w=1101&h=883)
 
 
 For example tables and content see https://docs.google.com/spreadsheets/d/1IoUEMMHAtzLwTBp6px-Dk1Op_4MjxaeDFaiWiWCd09g/edit?usp=sharing
