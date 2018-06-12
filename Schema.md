@@ -4,27 +4,27 @@ One row for every subject and year with subjects being government agencies, all 
 
 | Field | Type | Foreign Key | Required | Description | Example |
 |--|--|--|--|--|--|
-| date | Date (format TBD) | Yes | Yes | date of the survey, possible formats yyyy, yyyymm, yyyymmdd | `20180801` |
-| subject_id | text | No | Yes | the government entity or sector | `aog` |
-| indicator_fa_1 | number | No | Yes | focus area 1 outcome in percentage | `30` | 
-| indicator_fa_2 | number | No | Yes | focus area 2 outcome in percentage | `30` |
-| indicator_fa_3 | number | No | Yes | focus area 3 outcome in percentage | `30` |
-| indicator_fa_4 | number | No | Yes | focus area 4 outcome in percentage | `30` |
-| indicator_fa_5 | number | No | Yes | focus area 5 outcome in percentage | `30` |
-| indicator_fa_6 | number | No | Yes | focus area 6 outcome in percentage | `30` |
-| indicator_availability_1 | number | No | No | question 3/option 1 outcome in percentage 'open standard API' | `11` |  
-| indicator_availability_2 | number | No | No | question 3/option 2 outcome in percentage 'proprietary API' | `11` |
-| indicator_availability_3 | number | No | No | question 2/option 2 outcome in percentage 'data.govt API service' | `11` |
-| indicator_availability_4 | number | No | No | question 2/option 3 outcome in percentage 'Koordinates API service' | `11` |
-| indicator_availability_5 | number | No | No | question 2/option 4 outcome in percentage 'Amazon API service' | `11` |
-| indicator_availability_6 | number | No | No | question 2/option 5 outcome in percentage 'Qlik API service' | `11` |
-| indicator_availability_7 | number | No | No | question 2/option 6 outcome in percentage 'Tableau API service' | `11` |
-| indicator_availability_8 | number | No | No | question 2/option 7 outcome in percentage 'ESRI API service' | `11` |
-| indicator_availability_9 | number | No | No | question 2/option 1 outcome in percentage 'Our own API service' | `11` |
-| agencies_total | number | No | number of participating government agencies | `22` |
-| assets_total | number | No | total number of assets in data.govt.nz at time of survey - all of government only | `12345` |
-| assets_nzgoal | number | No | number of assets using NZGOAL at time of survey - all of government only | `1234` |
-| assets_api | number | No | number of assets with API at time of survey - all of government only | `1234` |
+| date | Date (format TBD) | yes | yes | date of the survey, possible formats yyyy, yyyymm, yyyymmdd | `20180801` |
+| subject_id | text | no | yes | the government entity or sector | `aog` |
+| indicator_fa_1 | number | no | yes | focus area 1 outcome in percentage | `30` | 
+| indicator_fa_2 | number | no | yes | focus area 2 outcome in percentage | `30` |
+| indicator_fa_3 | number | no | yes | focus area 3 outcome in percentage | `30` |
+| indicator_fa_4 | number | no | yes | focus area 4 outcome in percentage | `30` |
+| indicator_fa_5 | number | no | yes | focus area 5 outcome in percentage | `30` |
+| indicator_fa_6 | number | no | yes | focus area 6 outcome in percentage | `30` |
+| indicator_availability_1 | number | no | no | question 3/option 1 outcome in percentage 'open standard API' | `11` |  
+| indicator_availability_2 | number | no | no | question 3/option 2 outcome in percentage 'proprietary API' | `11` |
+| indicator_availability_3 | number | no | no | question 2/option 2 outcome in percentage 'data.govt API service' | `11` |
+| indicator_availability_4 | number | no | no | question 2/option 3 outcome in percentage 'Koordinates API service' | `11` |
+| indicator_availability_5 | number | no | no | question 2/option 4 outcome in percentage 'Amazon API service' | `11` |
+| indicator_availability_6 | number | no | no | question 2/option 5 outcome in percentage 'Qlik API service' | `11` |
+| indicator_availability_7 | number | no | no | question 2/option 6 outcome in percentage 'Tableau API service' | `11` |
+| indicator_availability_8 | number | no | no | question 2/option 7 outcome in percentage 'ESRI API service' | `11` |
+| indicator_availability_9 | number | no | no | question 2/option 1 outcome in percentage 'Our own API service' | `11` |
+| agencies_total | number | no | no | number of participating government agencies | `22` |
+| assets_total | number | no | no | total number of assets in data.govt.nz at time of survey - all of government only | `12345` |
+| assets_nzgoal | number | no | no | number of assets using NZGOAL at time of survey - all of government only | `1234` |
+| assets_api | number | no | no | number of assets with API at time of survey - all of government only | `1234` |
 
 ### Table 'Subjects'
 
@@ -52,7 +52,7 @@ One row for every year and key insight outcome
 
 | Field | Type | Foreign Key | Required | Description | Example |
 |--|--|--|--|--|--|
-| date | Date (format TBD) | No | Yes | date of the survey, possible formats yyyy, yyyymm, yyyymmdd | `20180801` |
-| indicator_id | string | Yes | Yes | insight reference | `insight1` | 
-| value | number | No | Yes | a percentage outcome for specific insight | `90` |
-| text | string | No | Yes | the outcome comment/text for value | `of agencies have released data` |
+| date | Date (format TBD) | no | yes | date of the survey, possible formats yyyy, yyyymm, yyyymmdd | `20180801` |
+| indicator_id | string | yes | yes | insight reference | `insight1` | 
+| value | number | no | yes | a percentage outcome for specific insight | `90` |
+| text | string | no | yes | the outcome comment/text for value | `of agencies have released data` |
