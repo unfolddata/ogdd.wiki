@@ -1,3 +1,5 @@
+For example tables and content see https://docs.google.com/spreadsheets/d/1IoUEMMHAtzLwTBp6px-Dk1Op_4MjxaeDFaiWiWCd09g/edit?usp=sharing
+
 ### Table 'Outcomes'
 
 One row for every subject and year with subjects being government agencies, all of government or potentially also sectors of agencies
@@ -25,6 +27,19 @@ One row for every subject and year with subjects being government agencies, all 
 | assets_total | number | no | no | total number of assets in data.govt.nz at time of survey - all of government only | `12345` |
 | assets_nzgoal | number | no | no | number of assets using NZGOAL at time of survey - all of government only | `1234` |
 | assets_api | number | no | no | number of assets with API at time of survey - all of government only | `1234` |
+
+***
+
+### Alternative table 'Outcomes'
+
+One row for every outcome value, subject and year with subjects being government agencies, all of government or potentially also sectors of agencies
+
+| Field | Type | Foreign Key | Required | Description | Example |
+|--|--|--|--|--|--|
+| date | Date (format TBD) | no | yes | date of the survey, possible formats yyyy, yyyymm, yyyymmdd | `20180801` |
+| subject_id | text | yes | yes | the government entity or sector | `aog` |
+| indicator_id | string | yes | yes | reference to indicator | `fa1` | 
+| value | string | no | yes | the outcome | `30` |
 
 ***
 
