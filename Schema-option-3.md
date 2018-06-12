@@ -58,6 +58,7 @@ One row for every year and key insight outcome
 
 | Field | Type | Foreign Key | Required | Description | Example |
 |--|--|--|--|--|--|
+| id | number | no | yes | row id | `1` | 
 | survey_id| string | yes | yes | reference to survey| `1` |
 | indicator_id | string | yes | yes | insight reference | `insight1` | 
 | value | number | no | yes | a percentage outcome for specific insight | `90` |
