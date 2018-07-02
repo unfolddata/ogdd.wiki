@@ -2,7 +2,7 @@ Alternative schema to allow providing full range of answers for each insight (th
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vSSeGsNnzwL-UqpHQpojFmJ4yuChowchWaeQqx-QfOc2oAsAQDcY_2Rpb_l6NozyA739lX0vWlGxTkr/pub?w=1071&h=736)
 
-For example tables and content see https://docs.google.com/spreadsheets/d/1IoUEMMHAtzLwTBp6px-Dk1Op_4MjxaeDFaiWiWCd09g/edit?usp=sharing
+For example tables and content see https://docs.google.com/spreadsheets/d/1G9z2byiTCyavyX-WCuA6USuhdQxy8hJqUFyOo_q0RQ8/edit?usp=sharing
 
 ### Table 'Outcomes'
 
