@@ -1,8 +1,30 @@
-Alternative schema to allow providing full range of answers for each insight (that may be based of a combination of answers). The **Insights** table has now for every insight only one indicator (the underlying question) and list of answers it refers to. **Outcomes** continue to be stored as one value per row, but now allow specifying answer values (`yes`, `no`, `not_sure`, ...) and answer display text. **Indicators** now also reference the survey question number (optional and for future reference). Asset information removed from **Survey** table as it can be stored in **Outcomes**.
+The schema is another iteration of the initially designed schema ([Schema v1](SUPERSEDED:-Schema-v1)) and defines a total of 5 (almost fully) normalised data tables:
 
-![](https://docs.google.com/drawings/d/e/2PACX-1vSSeGsNnzwL-UqpHQpojFmJ4yuChowchWaeQqx-QfOc2oAsAQDcY_2Rpb_l6NozyA739lX0vWlGxTkr/pub?w=1071&h=736)
+1. `outcomes`: the principal table that stores all quantitative data points 
+2. `indicators`: a table defining the principal metrics, including aggregates and individual survey questions, used across the different [components](Components)
+3. `insights`: table for storing the key insights that each is based on a single survey question (stored in `indicators`
+4. `surveys`: a basic look-up table storing all survey related information
+5. `subjects`: a basic look-up table for storing all participating agencies (when agency level data is included) or agency aggregates ("All of Government")
 
-For example tables and content see https://docs.google.com/spreadsheets/d/1G9z2byiTCyavyX-WCuA6USuhdQxy8hJqUFyOo_q0RQ8/edit?usp=sharing
+
+### Changes from [previous schema version](SUPERSEDED:-Schema-v3)
+
+* `insights`: now has one indicator for every insight (the underlying question) and list of answers it refers to
+* `outcomes`: now allows specifying answer values (`yes`, `no`, `not_sure`, ...) and answer display text 
+* `indicators`: now also references the survey question number (optional and for future reference)
+* `surveys`: asset information (data asset component) now defined in `indicators` and values stored in `outcomes`
+
+### Schema diagram
+
+This diagram shows the individual fields of each table, indicating private (PK) and foreign (FK) keys, as well as the relationships between the tables
+
+![](https://docs.google.com/drawings/d/e/2PACX-1vSSeGsNnzwL-UqpHQpojFmJ4yuChowchWaeQqx-QfOc2oAsAQDcY_2Rpb_l6NozyA739lX0vWlGxTkr/pub?w=1029&h=699)
+
+### Example data and contents
+
+For some example data, please see
+* Google Spreadsheet: https://docs.google.com/spreadsheets/d/1G9z2byiTCyavyX-WCuA6USuhdQxy8hJqUFyOo_q0RQ8/edit?usp=sharing
+* data.govt public test API: https://uat.data.govt.nz/dataset/open-data-dashboard
 
 ### Table 'Outcomes'
 
@@ -25,7 +47,7 @@ One row for every survey
 
 | Field | Type | Required | Description | Example |
 |--|--|--|--|--|
-| id | string | yes | the survey id | `1` |
+| survey_id | string | yes | the survey id | `1` |
 | date | string | yes | the survey date | `20180801` |
 | agencies_total | number | no | number of participating government agencies | `22` |
 
@@ -36,7 +58,7 @@ One row for every subject of interest with subjects being government agencies, a
 
 | Field | Type | Required | Description | Example |
 |--|--|--|--|--|
-| id | string | yes | the subject id | `aog` |
+| subject_id | string | yes | the subject id | `aog` |
 | title | string | yes | the subject title | `All of Government` |
 
 ***
@@ -47,7 +69,7 @@ One row for every outcome indicator. Implicitly referenced from Outcomes table c
 
 | Field | Type | Required | Description | Example |
 |--|--|--|--|--|
-| id | string | yes | the indicator id | `fa1` |
+| indicator id | string | yes | the indicator id | `fa1` |
 | title | string | yes | title of indicator or survey question | `Data Management Processes` |
 | description | string | yes | description for indicator or survey question | `Identifies the key business processes that underpin data ...` |
 | indicator_id | string | no | parent-indicator, e.g the focus area indicator a question indicator belongs to | `fa1` |
