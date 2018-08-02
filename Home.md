@@ -1,2 +1,2 @@
 - [Components](Components) 
-- [Data model](Schema-option-4)
+- [Data model/schema](Schema)
