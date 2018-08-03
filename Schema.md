@@ -97,6 +97,6 @@ One row for every year and key insight outcome
 |--|--|--|--|--|--|
 | survey_id| string | yes | yes | reference to survey| `1` |
 | indicator_id | string | yes | yes | insight reference | `insight1` | 
-| value | number | no | yes | a percentage outcome for specific insight (TBD: could also be derived from outcome_answers)| `90` |
+| value | number | no | yes | a percentage outcome for specific insight | `90` |
 | text | string | no | yes | the outcome comment/text for insight | `of agencies have released data` |
 | outcome_answers | string | yes | no | a list of answer values that the insight refers to | `no, not_sure` |
