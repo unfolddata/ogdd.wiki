@@ -6,6 +6,7 @@ The schema is another iteration of the initially designed schema ([Schema v1](SU
 4. `surveys`: a basic look-up table storing all survey related information
 5. `subjects`: a basic look-up table for storing all participating agencies (when agency level data is included) or agency aggregates ("All of Government")
 
+***
 
 ### Changes from [previous schema version](SUPERSEDED:-Schema-v3)
 
@@ -14,19 +15,29 @@ The schema is another iteration of the initially designed schema ([Schema v1](SU
 * `indicators`: now also references the survey question number (optional and for future reference)
 * `surveys`: asset information (data asset component) now defined in `indicators` and values stored in `outcomes`
 
-### Schema diagram
+***
+
+## Schema diagram
 
 This diagram shows the individual fields of each table, indicating private (PK) and foreign (FK) keys, as well as the relationships between the tables
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vSSeGsNnzwL-UqpHQpojFmJ4yuChowchWaeQqx-QfOc2oAsAQDcY_2Rpb_l6NozyA739lX0vWlGxTkr/pub?w=1029&h=699)
 
-### Example data and contents
+***
+
+## Example data
 
 For some example data, please see
 * Google Spreadsheet: https://docs.google.com/spreadsheets/d/1G9z2byiTCyavyX-WCuA6USuhdQxy8hJqUFyOo_q0RQ8/edit?usp=sharing
 * data.govt public test API: https://uat.data.govt.nz/dataset/open-data-dashboard
 
-### Table 'Outcomes'
+***
+
+## Tables and fields
+
+***
+
+### Table `outcomes`
 
 One row for every outcome value, subject and year with subjects being government agencies, all of government or potentially also sectors of agencies
 
@@ -41,7 +52,7 @@ One row for every outcome value, subject and year with subjects being government
 
 ***
 
-### Table 'Surveys'
+### Table `surveys`
 
 One row for every survey
 
@@ -52,7 +63,7 @@ One row for every survey
 | agencies_total | number | no | number of participating government agencies | `22` |
 
 ***
-### Table 'Subjects'
+### Table `subjects`
 
 One row for every subject of interest with subjects being government agencies, all of government or potentially also sectors of agencies. Referenced from Outcomes table.
 
@@ -63,7 +74,7 @@ One row for every subject of interest with subjects being government agencies, a
 
 ***
 
-### Table 'Indicators'
+### Table `indicators`
 
 One row for every outcome indicator. Implicitly referenced from Outcomes table columns or from Outcomes table row (alternative design)
 
@@ -78,7 +89,7 @@ One row for every outcome indicator. Implicitly referenced from Outcomes table c
 
 ***
 
-### Table 'Insights'
+### Table `insights`
 
 One row for every year and key insight outcome
 
