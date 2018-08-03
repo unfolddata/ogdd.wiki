@@ -35,8 +35,6 @@ For some example data, please see
 
 ## Tables and fields
 
-***
-
 ### Table `outcomes`
 
 One row for every outcome value, subject and year with subjects being government agencies, all of government or potentially also sectors of agencies
