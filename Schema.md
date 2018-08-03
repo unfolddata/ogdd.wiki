@@ -78,10 +78,10 @@ One row for every outcome indicator. Implicitly referenced from Outcomes table c
 
 | Field | Type | Required | Description | Example |
 |--|--|--|--|--|
-| indicator id | string | yes | the indicator id | `fa1` |
+| indicator_id | string | yes | the indicator id | `fa1` |
 | title | string | yes | title of indicator or survey question | `Data Management Processes` |
 | description | string | yes | description for indicator or survey question | `Identifies the key business processes that underpin data ...` |
-| indicator_id | string | no | parent-indicator, e.g the focus area indicator a question indicator belongs to | `fa1` |
+| parent_indicator_id | string | no | parent-indicator, e.g the focus area indicator a question indicator belongs to | `fa1` |
 | type | string | no | type of indicator - one of percentage, absolute, qualitative (TBD) | `percentage` |
 | question_no | number | no | the survey question number | `26` |
 
