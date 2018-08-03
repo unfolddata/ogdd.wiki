@@ -36,8 +36,8 @@ One row for every outcome value, subject and year with subjects being government
 | subject_id | string | yes | yes | the government entity or sector | `aog` |
 | indicator_id | string | yes | yes | reference to indicator | `fa1` | 
 | value | string | no | yes | the outcome | `30` |
-| answer | string | no | no | the answer value if indicator is a survey question | `not_sure` |
-| answer_text | string | no | no | the answer display text value if indicator is a survey question | `Are not sure` |
+| answer | string | no | no | the answer value if indicator is a survey question - for yes/no questions one of `yes`, `no`, `not_sure`, `not_warranted`, `not_stated`, `developing`, `like_to` or other suitable values for other multiple choice questions (`download`, `api`) | `not_sure` |
+| answer_text | string | no | no | the answer display text if indicator is a survey question | `Are not sure` |
 
 ***
 
