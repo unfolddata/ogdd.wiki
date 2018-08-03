@@ -58,7 +58,7 @@ One row for every subject of interest with subjects being government agencies, a
 
 | Field | Type | Required | Description | Example |
 |--|--|--|--|--|
-| subject_id | string | yes | the subject id | `aog` |
+| subject_id | string | yes | the subject id | `all` |
 | title | string | yes | the subject title | `All of Government` |
 
 ***
