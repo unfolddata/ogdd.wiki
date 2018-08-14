@@ -30,6 +30,12 @@ An overview of the different chart components can be found here
 
 ***
 
+## Accessibility
+
+[Accessibility](Accessibility)
+
+***
+
 ## Development
 
 For everything about the source code, including used technologies and instructions for installing and building the application, please see 
