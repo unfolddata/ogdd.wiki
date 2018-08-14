@@ -6,10 +6,6 @@ The principal application data is hosted on data.govt.nz's CKAN data management 
 4. **surveys**: a basic look-up table storing all survey related information
 5. **subjects**: a basic look-up table for storing all participating agencies (when agency level data is included) or agency aggregates ("All of Government")
 
+For details about the individual tables please refer to the **[>> data model/schema](Schema)**.
 
-
-Data model and API
-
-
-- [API](API)
-- [Schema](Schema)
+For more information about how to update the data and include information from future surveys please see **[>> How to update data](How-to-update-data)**.
