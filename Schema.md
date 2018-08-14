@@ -1,19 +1,10 @@
 The schema is another iteration of the initially designed schema ([Schema v1](SUPERSEDED:-Schema-v1)) and defines a total of 5 (almost fully) normalised data tables:
 
-1. `outcomes`: the principal table that stores all quantitative data points 
-2. `indicators`: a table defining the principal metrics, including aggregates and individual survey questions, used across the different [components](Components)
-3. `insights`: table for storing the key insights that each is based on a single survey question (stored in `indicators`
-4. `surveys`: a basic look-up table storing all survey related information
-5. `subjects`: a basic look-up table for storing all participating agencies (when agency level data is included) or agency aggregates ("All of Government")
-
-***
-
-### Changes from [previous schema version](SUPERSEDED:-Schema-v3)
-
-* `insights`: now has one indicator for every insight (the underlying question) and list of answers it refers to
-* `outcomes`: now allows specifying answer values (`yes`, `no`, `not_sure`, ...) and answer display text 
-* `indicators`: now also references the survey question number (optional and for future reference)
-* `surveys`: asset information (data asset component) now defined in `indicators` and values stored in `outcomes`
+1. **outcomes**: the principal table that stores all quantitative data points 
+2. **indicators**: a table defining the principal metrics, including aggregates and individual survey questions, used across the different [components](Components)
+3. **insights**: table for storing the key insights that each is based on a single survey question (stored in `indicators`
+4. **surveys**: a basic look-up table storing all survey related information
+5. **subjects**: a basic look-up table for storing all participating agencies (when agency level data is included) or agency aggregates ("All of Government")
 
 ***
 
