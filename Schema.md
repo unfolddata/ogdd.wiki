@@ -16,14 +16,6 @@ This diagram shows the individual fields of each table, indicating private (PK) 
 
 ***
 
-## Example data
-
-For some example data, please see
-* Google Spreadsheet: https://docs.google.com/spreadsheets/d/1G9z2byiTCyavyX-WCuA6USuhdQxy8hJqUFyOo_q0RQ8/edit?usp=sharing
-* data.govt public test API: https://uat.data.govt.nz/dataset/open-data-dashboard
-
-***
-
 ## Tables and fields
 
 ### Table `outcomes`
