@@ -52,6 +52,8 @@ Component shows progress over time for all of government for percentage of data 
 
 _Note: the data for this component is not based on the survey but on the actual data made available on data.govt.nz_
 
+***
+
 ### 5. Key Insights
 
 Component show key insights for all of government for a single survey aggregated for all agencies. Opposed to components 1-3 where (aggregated) percentages of 'yes' answers are shown, insights can highlight one or more answers for a question, including any additional answers such as 'no', 'under development', 'would like to', 'not warranted'. The user can select previous surveys for previous key insights.
