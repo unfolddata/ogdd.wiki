@@ -2,7 +2,7 @@
 
 For an overview of the application's high level architecture, please see
 
-[Architecture](Architecture)
+**[Architecture](Architecture)**
 
 ***
 
@@ -10,7 +10,7 @@ For an overview of the application's high level architecture, please see
 
 To learn about the data model/schema and the data.govt API endpoints, please see 
 
-[Data](Data)
+**[Data](Data)**
 
 ***
 
@@ -18,7 +18,7 @@ To learn about the data model/schema and the data.govt API endpoints, please see
 
 To see how the application text is maintained, check out
 
-[Text](Text)
+**[Text](Text)**
 
 ***
 
@@ -26,13 +26,13 @@ To see how the application text is maintained, check out
 
 An overview of the different chart components can be found here
 
-[Charts](Charts) 
+**[Charts](Charts) **
 
 ***
 
 ## Accessibility
 
-[Accessibility](Accessibility)
+**[Accessibility](Accessibility)**
 
 ***
 
@@ -40,7 +40,7 @@ An overview of the different chart components can be found here
 
 For everything about the source code, including used technologies and instructions for installing and building the application, please see 
 
-[Development](Development)
+**[Development](Development)**
 
 ***
 
@@ -48,4 +48,4 @@ For everything about the source code, including used technologies and instructio
 
 Finally, for the credits please have a look at
 
-[Credits](Credits)
+**[Credits](Credits)**
