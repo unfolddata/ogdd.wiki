@@ -14,9 +14,9 @@ For an overview of the application's high level architecture, please see
 
 ***
 
-## Data
+## Survey data, insights & other indicators
 
-To learn about the data model/schema and the data.govt API endpoints, please see 
+To learn about how the survey data, insights and other indicators are stored and retrieved please have a look at the data model/schema and the data.govt API endpoints: 
 
 **[Data](Data)**
 
