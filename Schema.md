@@ -6,6 +6,8 @@ The schema is another iteration of the initially designed schema ([Schema v1](SU
 4. **surveys**: a basic look-up table storing all survey related information
 5. **subjects**: a basic look-up table for storing all participating agencies (when agency level data is included) or agency aggregates ("All of Government")
 
+_Note: initially and while agency-level data is not published, the **subjects** table will only include 1 entry for All of Government._
+
 ***
 
 ## Schema diagram
