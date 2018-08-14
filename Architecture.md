@@ -19,7 +19,7 @@ The OGDD application itself consists of
 * a JSON labels file for all other application text, and finally
 * vector graphics (SVGs) for the application logo and icons.
 
-When deployed all of the above will be bundled into a **single JavaScript file**, including all styles and graphics, making it easy to integrate, for example with a PHP template. 
+When deployed, all of the above will be bundled into a **single JavaScript file**, including all styles and graphics, making it easy to integrate, for example with a PHP template. 
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vTm-ypu8EpfuOY7yqLiaZbHhuxRKYqpaCAXSYlkD1X34LUWP11aNPH5v4DCKo6QFKsVeOuGftzfTz-9/pub?w=554&h=546)
 
