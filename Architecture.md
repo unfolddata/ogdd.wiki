@@ -7,6 +7,8 @@ This OGDD application is a single-page application that is being published on a 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vSv5O6alEOrp9yhiqolEyB90c74xL7iMPD6fPJqEEBVZBUM2y4GzhwDIAxx3LdazX_OGoNtDI8o8Ixl/pub?w=554&h=546)
 
 Please also see [Development](Development) for details.
+
+***
  
 ### System components
 
