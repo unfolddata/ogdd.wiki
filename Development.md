@@ -6,7 +6,7 @@
 ### Installation, run, build, etc
 
 - [Installation](Installation)
-- [Development server](Dev Server)
+- [Development server](Dev-Server)
 - [Build](Build)
 
 ### Code documentation (React Styleguidist)
