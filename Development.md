@@ -3,7 +3,7 @@
 
 ***
 
-## Installation, run, build, etc
+## Installation & usage
 
 ### Installation
 
