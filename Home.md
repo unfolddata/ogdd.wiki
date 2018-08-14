@@ -2,7 +2,7 @@
 
 An overview of the different chart components that provide highlight different aspects of the survey results can be found here
 
-**[Charts](Charts)**
+**[>> Charts](Charts)**
 
 ***
 
@@ -10,15 +10,14 @@ An overview of the different chart components that provide highlight different a
 
 For an overview of the application's high level architecture, please see
 
-**[Architecture](Architecture)**
+**[>> Architecture](Architecture)**
 
 ***
 
-## Survey data, insights & other indicators
-
+## Data
 To learn about how the survey data, insights and other indicators are stored and retrieved please have a look at the data model/schema and the data.govt API endpoints: 
 
-**[Data](Data)**
+**[>> Data](Data)**
 
 ***
 
@@ -26,13 +25,13 @@ To learn about how the survey data, insights and other indicators are stored and
 
 To see how the application text is maintained, check out
 
-**[Text](Text)**
+**[>> Text](Text)**
 
 ***
 
 ## Accessibility
 
-**[Accessibility](Accessibility)**
+**[>> Accessibility](Accessibility)**
 
 ***
 
@@ -40,7 +39,7 @@ To see how the application text is maintained, check out
 
 For everything about the source code, including used technologies and instructions for installing and building the application, please see 
 
-**[Development](Development)**
+**[>> Development](Development)**
 
 ***
 
@@ -48,4 +47,4 @@ For everything about the source code, including used technologies and instructio
 
 Finally, for the credits please have a look at
 
-**[Credits](Credits)**
+**[>> Credits](Credits)**
