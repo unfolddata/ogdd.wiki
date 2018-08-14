@@ -1,3 +1,11 @@
+## Chart components
+
+An overview of the different chart components that provide highlight different aspects of the survey results can be found here
+
+**[Charts](Charts)**
+
+***
+
 ## High level architecture
 
 For an overview of the application's high level architecture, please see
@@ -19,14 +27,6 @@ To learn about the data model/schema and the data.govt API endpoints, please see
 To see how the application text is maintained, check out
 
 **[Text](Text)**
-
-***
-
-## Charts
-
-An overview of the different chart components can be found here
-
-**[Charts](Charts) **
 
 ***
 
