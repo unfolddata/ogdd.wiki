@@ -12,13 +12,13 @@ Please also see [Development](Development) for details.
 
 The OGDD application itself consists of 
 
-* a Redux store to maintain application state,
-* React components that encapsulate their logic and layout,
-* Styled components for application styles,
-* Markdown files for static editorial content, 
-* a labels file for all other application text, and finally
-* vector graphics for the application logo and icons.
+* a [Redux](https://redux.js.org/) store to maintain application state,
+* [React](https://reactjs.org/) components that encapsulate their logic and layout,
+* [Styled components](https://www.styled-components.com) for application styles,
+* [Markdown](https://en.wikipedia.org/wiki/Markdown) files for static editorial content, 
+* a JSON labels file for all other application text, and finally
+* vector graphics (SVGs) for the application logo and icons.
 
-When deployed all of the above will be bundled into a single JavaScript file, including all styles and graphics.
+When deployed all of the above will be bundled into a **single JavaScript file**, including all styles and graphics, making it easy to integrate, for example with a PHP template. 
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vTm-ypu8EpfuOY7yqLiaZbHhuxRKYqpaCAXSYlkD1X34LUWP11aNPH5v4DCKo6QFKsVeOuGftzfTz-9/pub?w=554&h=546)
