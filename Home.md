@@ -1,6 +1,7 @@
 ## High level architecture
 
 For an overview of the application's high level architecture, please see
+
 [Architecture](Architecture)
 
 ***
@@ -8,6 +9,7 @@ For an overview of the application's high level architecture, please see
 ## Data
 
 To learn about the data model/schema and the data.govt API endpoints, please see 
+
 [Data](Data)
 
 ***
@@ -15,6 +17,7 @@ To learn about the data model/schema and the data.govt API endpoints, please see
 ## Text
 
 To see how the application text is maintained, check out
+
 [Text](Text)
 
 ***
@@ -22,6 +25,7 @@ To see how the application text is maintained, check out
 ## Charts
 
 An overview of the different chart components can be found here
+
 [Charts](Charts) 
 
 ***
@@ -29,6 +33,7 @@ An overview of the different chart components can be found here
 ## Development
 
 For everything about the source code, including used technologies and instructions for installing and building the application, please see 
+
 [Development](Development)
 
 ***
