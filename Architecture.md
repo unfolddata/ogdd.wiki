@@ -22,3 +22,5 @@ The OGDD application itself consists of
 When deployed all of the above will be bundled into a **single JavaScript file**, including all styles and graphics, making it easy to integrate, for example with a PHP template. 
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vTm-ypu8EpfuOY7yqLiaZbHhuxRKYqpaCAXSYlkD1X34LUWP11aNPH5v4DCKo6QFKsVeOuGftzfTz-9/pub?w=554&h=546)
+
+Again, please refer to [Development](Development) for details.
