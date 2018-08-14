@@ -21,3 +21,8 @@
 `yarn run doc`/`npm run doc`
 
 Generated code documentation as HTML is available on [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
+
+*** 
+
+## Integration
+
