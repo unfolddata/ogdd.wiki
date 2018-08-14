@@ -1,33 +1,23 @@
-## Architecture
+## High level architecture
 
-[Architecture]()
-
---
+[Architecture](Architecture)
 
 ## Data
-- [Data model/schema](Schema)
 
---
+[Data](Data)
 
 ## Text
 
---
+[Text](Text)
 
 ## Charts
-- [Components](Components) 
 
---
+[Charts](Charts) 
 
 ## Development
 
-### Technologies
+[Development](Development)
 
-### Installation
-
-### Code documentation (React Styleguidist)
-
-Generated code documentation as HTML is available on [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
-
--- 
+***
 
 ## Credits
