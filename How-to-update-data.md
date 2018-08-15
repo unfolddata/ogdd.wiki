@@ -86,7 +86,7 @@ Add a new row to the **indicators** table for any new survey questions that a ne
 - `subject_id`: `all` (All of Government)
 - `indicator_id`: the identifier for the question indicator the value refers to
 - `value`: the percentage score for the indicator and each answer
-- `answer`: one of `yes`, `developing`, `like_to`, `not_sure`, `not_warranted`,   `no`, `not_stated`
+- `answer`: one of `yes`, `developing`, `like_to`, `not_sure`, `not_warranted`, `no`, `not_stated`
 - `answer_text`: the corresponding answer display label
 
 ### 5. Update **insights** table
