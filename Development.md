@@ -11,15 +11,13 @@ Here is a list of packages that this application is built on (please see [packag
 - [ImmutableJS](https://facebook.github.io/immutable-js/): A library for immutable data collections
 - [Styled Components](https://github.com/styled-components/styled-components): Low-level styling constructs for styling components
 - [react-vis](https://github.com/uber/react-vis): a system for composable data visualisation components based on [d3](https://d3js.org/)
-- [react-hash-route](https://github.com/mvolkmann/react-hash-route)
+- [react-hash-route](https://github.com/mvolkmann/react-hash-route): simple hash-based routing 
 
 ### Development libraries
 
-***
-
-### Project structure
-
-
+- [Webpack](https://webpack.js.org/): for bundling JavaScript files and assets
+- [React Styleguidist](https://react-styleguidist.js.org/): for generating React component and other code documentation
+- [documentation.js](https://documentation.js.org/): for other code documentation
 
 ***
 
@@ -40,7 +38,39 @@ Here is a list of packages that this application is built on (please see [packag
 
 `yarn run doc`/`npm run doc`
 
-Generated code documentation as HTML is available on [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
+The generated code documentation can be viewed online on [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
+
+***
+
+## Project structure
+
+### [src/](../../ogdd/blob/master/src/)
+
+The application source code structured following a [container/component architecture](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0#.4rmjqneiw) (see also [Architecture](Architecture)) with the following folders for JavaScript:
+
+* [src/containers/](../../ogdd/blob/master/src/containers/): 'smart' components connected to Redux store, as well as all other high-level 'path' containers (see also [Sitemap](Sitemap))
+* [src/components/](../../ogdd/blob/master/src/components/): 'dumb' components without store access and primarily concerned with layout and presentation
+* [src/styles/](../../ogdd/blob/master/src/styles/): primitive Styled Components for re-usable styles 
+* [src/utils/](../../ogdd/blob/master/src/utils/): JavaScript helper functions
+
+The generated code documentation can be viewed online on [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
+
+In addition there are folders for graphics and text:
+
+* [src/assets/](../../ogdd/blob/master/src/assets/): application graphics
+* [src/text/](../../ogdd/blob/master/src/text/): application text, including all labels and static editorial content (see also [Text](Text))
+
+### [data/](../../ogdd/blob/master/data/)
+
+Contains example data for development and testing.
+
+### [dist/](../../ogdd/blob/master/dist/)
+
+The compiled application bundle for integrating in data.govt CMS page template.
+
+### [styleguide/](../../ogdd/blob/master/styleguide/)
+
+The generated code documentation as raw HTML files. See [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html) to view online.
 
 *** 
 
