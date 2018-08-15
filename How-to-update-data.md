@@ -14,10 +14,11 @@ Example data used for application test can be found in the data folder of the re
 
 ### Update focus area description
 
-#### Update **indicators** table
+To update the description of a focus area:
 
-- In the **indicators** table find focus area row (one of `fa1`, `fa2`, `fa3`, `fa4`, `fa5`)
-- Update text in `description` column
+1. Open **indicators** table
+2. Find focus area row (one of `fa1`, `fa2`, `fa3`, `fa4`, `fa5`)
+3. Update text in `description` column
 
 ### Add a new survey
 
