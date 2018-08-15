@@ -27,7 +27,7 @@ Component shows aggregated progress over time for all agencies and All of Govern
 - **Subjects**: All agencies and All of Government 
 - **Data**: Survey questions aggregated for one focus area over time, in percentage
 - **Time**: All surveys
-- **Indicators**: see 1.
+- **Indicators**: Same as 1.
 - **Chart**: A single large time series charts for the selected focus area with one line for every subject.
 
 _Note: this component will only be available once individual agency data will be included._
