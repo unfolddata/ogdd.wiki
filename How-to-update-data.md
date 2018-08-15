@@ -6,7 +6,7 @@ To update the data:
 4. Save CSV files (ideally ensuring 'UTF-8 encoding' to preserve special characters such as macrons)
 5. Replace CSV files on data.govt.nz 
 
-Example data used for application test can be found in the data folder of the repository: [data/](../../ogdd/blob/master/data/)
+Example data used for application test can be found in the data folder of the repository: `[data/](../../ogdd/blob/master/data/)`
 
 ***
 
