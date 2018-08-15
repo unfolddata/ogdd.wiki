@@ -12,6 +12,13 @@ Example data used for application test can be found in the data folder of the re
 
 ## Common Use Cases
 
+### Update focus area description
+
+#### Update **indicators** table
+
+- In the **indicators** table find focus area row (one of `fa1`, `fa2`, `fa3`, `fa4`, `fa5`)
+- Update text in `description` column
+
 ### Add a new survey
 
 #### 1. Update **surveys** table
