@@ -25,10 +25,6 @@ These pages support markdown which means that basic formatting options and links
 - `[link text](http://link-target.org)`: [link text](http://link-target.org)
 - see https://commonmark.org/help/ for more options
 
-See also [Sitemap](Sitemap) for the different pages.
-
-
-
 ### Simple labels
 
 All basic labels are stored in a single JSON file: [labels.json](../../ogdd/blob/master/src/text/labels.json)
