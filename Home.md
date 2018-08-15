@@ -1,8 +1,8 @@
-## Chart components
+## Chart components & related indicators
 
-An overview of the different chart components that provide highlight different aspects of the survey results can be found here
+An overview of the different chart components and corresponding indicators that provide highlight different aspects of the survey results can be found here
 
-**[>> Charts](Charts)**
+**[>> Charts & indicators](Charts-&-indicators)**
 
 ***
 
