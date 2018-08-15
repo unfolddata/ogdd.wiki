@@ -1,14 +1,14 @@
-## Content layout
-
-An overview of the content structure
-
-**[>> Content layout](Content-layout)**
-
 ## Chart components & related indicators
 
 An overview of the different chart components and corresponding indicators that provide highlight different aspects of the survey results can be found here
 
 **[>> Charts & indicators](Charts-&-indicators)**
+
+## Content layout
+
+An overview of the content structure
+
+**[>> Content layout](Content-layout)**
 
 ***
 
