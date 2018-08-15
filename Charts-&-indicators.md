@@ -7,7 +7,6 @@ Component shows progress over time for a specific agency or All of Government ag
 - **Subjects**: Single agency or All of Government
 - **Data**: Survey questions aggregated by focus area over time, in percentage
 - **Time**: All surveys
-- **Charts**: Multiple time series charts (one for each focus area). All of Government shown as area chart, single agencies as line chart with All of Government as area in the background.
 - **Indicators**:
   - FA 1: Data management processes (database identifier `fa1`)
   - FA 2: Knowledge & skills (id `fa2`) 
@@ -15,6 +14,7 @@ Component shows progress over time for a specific agency or All of Government ag
   - FA 4: Licensing (id `fa4`)
   - FA 5: Investment and financial performance (id `fa5`)
   - FA 6: Strategic oversight (id `fa6`)
+- **Charts**: Multiple time series charts (one for each focus area). All of Government shown as area chart, single agencies as line chart with All of Government as area in the background.
 
 _Note: at time of publication, single agency data will not (yet) be provided but may be included once participating agencies agree to make their answers public._
 
@@ -27,8 +27,8 @@ Component shows aggregated progress over time for all agencies and All of Govern
 - **Subjects**: All agencies and All of Government 
 - **Data**: Survey questions aggregated for one focus area over time, in percentage
 - **Time**: All surveys
-- **Chart**: A single large time series charts for the selected focus area with one line for every subject.
 - **Indicators**: see 1.
+- **Chart**: A single large time series charts for the selected focus area with one line for every subject.
 
 _Note: this component will only be available once individual agency data will be included._
 
@@ -38,18 +38,14 @@ _Note: this component will only be available once individual agency data will be
 
 Component shows progress over time for all of government aggregated for all agencies and by API type and product based on selected survey questions
 
-2. Is your API based on open standards? Answers: Proprietary/Open standards
-3. What services do you use to publish your open data assets? Answers: 6 options
-
 - **Subject**: All of Government
 - **Data**: Selected survey questions, in percentage
 - **Time**: All surveys
-- **Charts**: 2 larger line charts for the first 2 questions with 2 answers and 1 small multiples chart for the 3rd question with one area chart for every possible answer 
 - **Indicators**:
-  - 1. How do you publish your open data assets? (database identifier `q03`, answers: Download/API)
-  - 2. Is your API based on open standards? (id `q05`, answers: Proprietary/Open standards)
-  - 3. What services do you use to publish your open data assets? (id `q04`, answers: 6 options)
-
+  - How do you publish your open data assets? (database identifier `q03`, answers: Download/API)
+  - Is your API based on open standards? (id `q05`, answers: Proprietary/Open standards)
+  - What services do you use to publish your open data assets? (id `q04`, answers: 6 options)
+- **Charts**: 2 larger line charts for the first 2 questions with 2 answers and 1 small multiples chart for the 3rd question with one area chart for every possible answer 
 ***
 
 ### 4. Data assets
@@ -59,11 +55,11 @@ Component shows progress over time for all of government for percentage of data 
 - **Subject**: All of Government
 - **Data**: Assets by type available on data.govt.nz, in absolute numbers at time of the surveys
 - **Time**: All surveys
-- **Charts**: 2 larger area time series charts for the 2 asset indicators, each with the total number of assets in the background for comparison 
 - **Indicators**:
-  - 1. Total number of assets available on data.govt.nz? (database identifier `assets`)
-  - 2. Data assets published using NZGOAL? (id `assets_nzgoal`)
-  - 3. Data assets published in machine readable format? (id `assets_machinereadable`)
+  - Total number of assets available on data.govt.nz? (database identifier `assets`)
+  - Data assets published using NZGOAL? (id `assets_nzgoal`)
+  - Data assets published in machine readable format? (id `assets_machinereadable`)
+- **Charts**: 2 larger area time series charts for the 2 asset indicators, each with the total number of assets in the background for comparison 
 
 _Note: the data for this component is not based on the survey but on the actual data made available on data.govt.nz_
 
@@ -76,5 +72,5 @@ Component show key insights for all of government for a single survey aggregated
 - **Subject**: All of Government
 - **Data**: Selected answers for selected survey questions, in percentage
 - **Time**: Single survey
-- **Charts**: In addition to the actual insight, the full range of answers for underlying survey question is shown as a simple stacked bar chart. 
 - **Indicators**: depending on key insight, any multiple choice survey question with answer options `yes`, `developing`, `like_to`, `not_sure`, `not_warranted`, `no`, `not_stated`
+- **Charts**: In addition to the actual insight, the full range of answers for underlying survey question is shown as a simple stacked bar chart. 
