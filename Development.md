@@ -55,7 +55,7 @@ The application source code structured following a [container/component architec
 
 It also contains the following noteworthy JavaSript files:
 
-* [src/index.js](../../ogdd/blob/master/src/index.js): kicks off the application and defines paths for the different pages (see [Sitemap](Sitemap))
+* [src/index.js](../../ogdd/blob/master/src/index.js): kicks off the application and defines hash routes for the different pages (see [Sitemap](Sitemap))
 * [src/store.js](../../ogdd/blob/master/src/store.js): configures the Redux store 
 * [src/global-styles.js](../../ogdd/blob/master/src/global-styles.js): defines global application styles, includes normalize.css for styled components
 
@@ -79,6 +79,35 @@ The compiled application bundle for integrating in data.govt CMS page template.
 The generated code documentation as raw HTML files. See [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html) to view online.
 
 *** 
+
+## Processes
+
+### Entry point
+
+[src/index.js](../../ogdd/blob/master/src/index.js) is the application entry point that renders the application into a 'root' HTML element `<div id="root"></div>`. It also sets up and synchronises the application store, global styles and hash routing. 
+
+### Storing data
+
+The application state is the single source of truth and kept in the Redux store. Any changes to the store can only be made by [reducers](../../ogdd/blob/master/src/containers/App/reducers.js) that respond to predefined [actions](../../ogdd/blob/master/src/containers/App/actions.js)) that components can dispatch.    
+
+### Reading data
+
+Connected, 'smart' components can read data from the store using [selectors](../../ogdd/blob/master/src/containers/App/selectors.js). In fact these smart components respond to any state changes with the selected data-subset and automatically re-render.
+
+### Loading data
+
+[Sagas](../../ogdd/blob/master/src/containers/App/sagas.js), like reducers, also respond to actions and kick off side effects. The `loadDataSaga` is responsible for requesting data either from the data.govt API (`if (value.source === 'api')`) or from example CSV files (`if (value.source === 'api')`)
+
+The data endpoints both for API (path and resource Ids) and CSV requests are configured in the application  [constants](../../ogdd/blob/master/src/containers/App/constants.js). Simply change the value for `API` to `false` to load the example test data.
+
+### Routing
+
+`navigateSaga`, another [saga](../../ogdd/blob/master/src/containers/App/sagas.js), is responsible for navigating within the application by triggering path or query changes using `react-hash-route`'s `route` function.
+
+Once the route is updated, 
+[src/index.js](../../ogdd/blob/master/src/index.js) will load the relevant path component, and also update the store which in turn will trigger any connected components and their children to re-render. 
+
+***
 
 ## Integration
 
