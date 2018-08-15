@@ -3,4 +3,14 @@ All application text is part of the application source code. Opposed to the [app
 There are 2 principal types of static text:
 
 1. Simple text labels all kept together in a single JSON file
-2. Formattable text for chart component descriptions and about page 
+2. Formattable text for chart component descriptions and about page
+
+***
+
+### Simple labels
+
+All basic labels are stored in a single JSON file: [labels.json](../../src/text/labels.json)
+
+### Formattable text
+
+(see also [Sitemap](Sitemap)
