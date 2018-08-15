@@ -1,6 +1,6 @@
-To update the data it is recommended to
+To update the data:
 
-1. Download the current data as CSV files from data.govt.nz
+1. Download the current data as CSV files from data.govt.nz (recommended)
 2. Open CSV files in MS Excel, or similar spreadsheet software 
 3. Make any changes to existing rows or add new rows for additional entries (see common use cases below)
 4. Save CSV files (ideally ensuring 'UTF-8 encoding' to preserve special characters such as macrons)
