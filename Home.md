@@ -4,11 +4,11 @@ An overview of the different chart components and corresponding indicators that 
 
 **[>> Charts & indicators](Charts-&-indicators)**
 
-## Content layout
+## Sitemap
 
 An overview of the content structure
 
-**[>> Content layout](Content-layout)**
+**[>> Sitemap](Sitemap)**
 
 ***
 
