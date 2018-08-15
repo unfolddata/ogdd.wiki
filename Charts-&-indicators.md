@@ -9,11 +9,11 @@ Component shows progress over time for a specific agency or All of Government ag
 - **Time**: All surveys
 - **Indicators**:
   - FA 1: Data management processes (database identifier `fa1`)
-  - FA 2: Knowledge & skills (id `fa2`) 
-  - FA 3: Stakeholder engagement & support (id `fa3`)
-  - FA 4: Licensing (id `fa4`)
-  - FA 5: Investment and financial performance (id `fa5`)
-  - FA 6: Strategic oversight (id `fa6`)
+  - FA 2: Knowledge & skills (`fa2`) 
+  - FA 3: Stakeholder engagement & support (`fa3`)
+  - FA 4: Licensing (`fa4`)
+  - FA 5: Investment and financial performance (`fa5`)
+  - FA 6: Strategic oversight (`fa6`)
 - **Charts**: Multiple time series charts (one for each focus area). All of Government shown as area chart, single agencies as line chart with All of Government as area in the background.
 
 _Note: at time of publication, single agency data will not (yet) be provided but may be included once participating agencies agree to make their answers public._
@@ -42,9 +42,9 @@ Component shows progress over time for all of government aggregated for all agen
 - **Data**: Selected survey questions, in percentage
 - **Time**: All surveys
 - **Indicators**:
-  - How do you publish your open data assets? (database identifier `q03`, answers: Download/API)
-  - Is your API based on open standards? (id `q05`, answers: Proprietary/Open standards)
-  - What services do you use to publish your open data assets? (id `q04`, answers: 6 options)
+  - How do you publish your open data assets? (database identifier `q03`)
+  - Is your API based on open standards? (`q05`)
+  - What services do you use to publish your open data assets? (q04`)
 - **Charts**: 2 larger line charts for the first 2 questions with 2 answers and 1 small multiples chart for the 3rd question with one area chart for every possible answer 
 ***
 
@@ -57,8 +57,8 @@ Component shows progress over time for all of government for percentage of data 
 - **Time**: All surveys
 - **Indicators**:
   - Total number of assets available on data.govt.nz? (database identifier `assets`)
-  - Data assets published using NZGOAL? (id `assets_nzgoal`)
-  - Data assets published in machine readable format? (id `assets_machinereadable`)
+  - Data assets published using NZGOAL? (`assets_nzgoal`)
+  - Data assets published in machine readable format? (`assets_machinereadable`)
 - **Charts**: 2 larger area time series charts for the 2 asset indicators, each with the total number of assets in the background for comparison 
 
 _Note: the data for this component is not based on the survey but on the actual data made available on data.govt.nz_
