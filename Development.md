@@ -34,6 +34,9 @@ Here is a list of packages that this application is built on (please see [packag
 ### Build
 `yarn run build`/`npm run build` to build prod bundle, it includes both treeshaking and uglify to optimize the code as much as possible.
 
+The product bundle will be located in the [dist/](../../ogdd/tree/master/dist) folder
+
+
 ### Code documentation (React Styleguidist)
 
 `yarn run doc`/`npm run doc`
