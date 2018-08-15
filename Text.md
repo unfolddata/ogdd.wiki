@@ -9,7 +9,7 @@ There are 2 principal types of static text:
 
 ### Simple labels
 
-All basic labels are stored in a single JSON file: [labels.json](../../src/text/labels.json)
+All basic labels are stored in a single JSON file: [labels.json](../src/text/labels.json)
 
 ### Formattable text
 
