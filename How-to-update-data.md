@@ -10,9 +10,9 @@ Example data used for application test can be found in the data folder of the re
 
 ***
 
-## Common Use Cases
+# Common Use Cases
 
-### Update focus area description
+## Update focus area description
 
 To update the description of a focus area:
 
@@ -20,9 +20,9 @@ To update the description of a focus area:
 2. Find focus area row (one of `fa1`, `fa2`, `fa3`, `fa4`, `fa5`)
 3. Update text in `description` column
 
-### Add a new survey
+## Add a new survey
 
-#### 1. Update **surveys** table
+### 1. Update **surveys** table
 
 Add a new row to the **surveys** table, specifying the following columns (see also [Schema](Schema)): 
 
@@ -30,14 +30,14 @@ Add a new row to the **surveys** table, specifying the following columns (see al
 - `date`: the date of the survey, formatted as YYYYMMDD or YYYY-MM-DD (please make sure that MS Excel does not mess with your formatting)
 - `agencies_total`: the number of participating agencies
 
-#### 2. Update **subjects** table (if single agencies introduced)
+### 2. Update **subjects** table (if single agencies introduced)
 
 Add a new row to the **subjects** table for every agency for that data is published for the first time, specifying the following columns (see also [Schema](Schema)):
 
 - `subject_id`: a unique agency identifier (it is recommended to use a sensible abbreviation (eg `dia` for Department of Internal Affairs)
 - `title`: the agency name
 
-#### 3. Update **indicators** table
+### 3. Update **indicators** table
 
 Add a new row to the **indicators** table for any new survey questions that a new key insight may refer to (only necessary if survey questions are not already included) (see also [Schema](Schema)):
 
@@ -48,7 +48,7 @@ Add a new row to the **indicators** table for any new survey questions that a ne
 - `description`: _leave blank_
 - `question`: the question number (optional, not currently used)
 
-#### 4. Update **outcomes** table
+### 4. Update **outcomes** table
 
 (See also [Schema](Schema) for table columns)
 
@@ -89,7 +89,7 @@ Add a new row to the **indicators** table for any new survey questions that a ne
 - `answer`: one of `yes`, `developing`, `like_to`, `not_sure`, `not_warranted`,   `no`, `not_stated`
 - `answer_text`: the corresponding answer display label
 
-#### 5. Update **insights** table
+### 5. Update **insights** table
 
 Add a new row to the **insights** table for every key insight, specifying the following columns (see also [Schema](Schema)) - please remember that each key insight can refer to one or more answers of the related underlying question:
 
