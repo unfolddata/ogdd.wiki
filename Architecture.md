@@ -15,7 +15,7 @@ Please also see [Development](Development) for details.
 The OGDD application itself consists of 
 
 * a [Redux](https://redux.js.org/) store to maintain application state,
-* [React](https://reactjs.org/) components that encapsulate their logic and layout,
+* [React](https://reactjs.org/) components that encapsulate their logic and layout (following a [container/component architecture](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0#.4rmjqneiw)),
 * [Styled components](https://www.styled-components.com) for application styles,
 * [Markdown](https://en.wikipedia.org/wiki/Markdown) files for static editorial content, 
 * a JSON labels file for all other application text, and finally
