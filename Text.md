@@ -9,7 +9,24 @@ There are 2 principal types of static text:
 
 ### Formattable text
 
-(see also [Sitemap](Sitemap)
+A markdown text file is available for each chart component description (displayed in the sidebar), for the about page content and about page sidebar content, stored in folder [/src/text](../../ogdd/blob/master/src/text):
+
+- [focus-areas.md](../../ogdd/blob/master/src/text/focus-areas.md): focus areas component description
+- [insights.md](../../ogdd/blob/master/src/text/insights.md): key insights component description
+- [data-assets.md](../../ogdd/blob/master/src/text/data-assets.md): data assets component description
+- [data-servcies.md](../../ogdd/blob/master/src/text/data-services.md): data services component description
+- [about.md](../../ogdd/blob/master/src/text/about.md): about page content
+- [about-aside.md](../../ogdd/blob/master/src/text/about-aside.md): about page sidebar content
+
+These pages support markdown which means that basic formatting options and links are supported. Common formatting options are
+
+- `**bold**`: **bold text**
+- `_italic_`: _italic text_
+- `[link text](http://link-target.org)`: [link text](http://link-target.org)
+- see https://commonmark.org/help/ for more options
+
+See also [Sitemap](Sitemap) for the different pages.
+
 
 
 ### Simple labels
