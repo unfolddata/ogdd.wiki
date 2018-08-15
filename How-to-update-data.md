@@ -52,7 +52,7 @@ Add a new row to the **indicators** table for any new survey questions that a ne
 
 (See also [Schema](Schema) for table columns)
 
-4.1. **Focus area** data ([chart components 1 and 2](Charts)): add one row for each focus area and subject (agency and/or All of Government):
+4.1. **Focus area** data ([chart components 1 and 2](Charts-&-indicators)): add one row for each focus area and subject (agency and/or All of Government):
 
 - `survey_id`: the identifier for the survey the value refers to
 - `subject_id`: the identifier for the subject the value refers to
@@ -61,7 +61,7 @@ Add a new row to the **indicators** table for any new survey questions that a ne
 - `answer`: _leave blank_
 - `answer_text`: _leave blank_
 
-4.2. **Data services** data([chart component3](Charts)): add one row for each data services indicator **and answer**:
+4.2. **Data services** data([chart component3](Charts-&-indicators)): add one row for each data services indicator **and answer**:
 
 - `survey_id`: the identifier for the survey the value refers to
 - `subject_id`: `all` (All of Government)
@@ -71,7 +71,7 @@ Add a new row to the **indicators** table for any new survey questions that a ne
 - `answer_text`: the corresponding answer label, for `q03` use `Files for download on agency website` and `We use API`, for `q05` use `Proprietary API` and `Open standard API`, for `q04` use `data.govt`, `Koordinates`, `Amazon`, `Qlik`, 
 `Tableau`, and `Esri` or whatever label you wish to display 
 
-4.3. **Data assets** data ([chart component 4](Charts)): add one row for each data asset indicator (see also [Schema](Schema)):
+4.3. **Data assets** data ([chart component 4](Charts-&-indicators)): add one row for each data asset indicator (see also [Schema](Schema)):
 
 - `survey_id`: the identifier for the survey the value refers to
 - `subject_id`: `all` (All of Government)
