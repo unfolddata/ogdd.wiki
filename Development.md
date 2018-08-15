@@ -53,6 +53,12 @@ The application source code structured following a [container/component architec
 * [src/styles/](../../ogdd/blob/master/src/styles/): primitive Styled Components for re-usable styles 
 * [src/utils/](../../ogdd/blob/master/src/utils/): JavaScript helper functions
 
+It also contains the following noteworthy JavaSript files:
+
+* [src/index.js](../../ogdd/blob/master/src/index.js): kicks off the application and defines paths for the different pages (see [Sitemap](Sitemap))
+* [src/store.js](../../ogdd/blob/master/src/store.js): configures the Redux store 
+* [src/global-styles.js](../../ogdd/blob/master/src/global-styles.js): defines global application styles, includes normalize.css for styled components
+
 The generated code documentation can be viewed online on [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
 
 In addition there are folders for graphics and text:
