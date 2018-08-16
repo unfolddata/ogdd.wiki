@@ -41,7 +41,7 @@ The product bundle will be located in the [dist/](../../ogdd/tree/master/dist) f
 
 `yarn run doc`/`npm run doc`
 
-The generated code documentation can be viewed online on [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
+The generated code documentation will be located in the [styleguide/](../../ogdd/tree/master/styleguide) folder and can be viewed online using [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
 
 ***
 
