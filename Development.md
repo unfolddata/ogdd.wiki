@@ -97,7 +97,7 @@ Connected, 'smart' components can read data from the store using [selectors](../
 
 ### Loading data
 
-[Sagas](../../ogdd/blob/master/src/containers/App/sagas.js), like reducers, also respond to actions and kick off side effects. The `loadDataSaga` is responsible for requesting data either from the data.govt API (`if (value.source === 'api')`) or from example CSV files (`if (value.source === 'api')`)
+[Sagas](../../ogdd/blob/master/src/containers/App/sagas.js), like reducers, also respond to actions and kick off side effects. The `loadDataSaga` is responsible for requesting data either from the data.govt API (`if (value.source === 'api')`) or from example CSV files (`if (value.source === 'csv')`)
 
 The data endpoints both for API (path and resource Ids) and CSV requests are configured in the application  [constants](../../ogdd/blob/master/src/containers/App/constants.js). Simply change the value for `API` to `false` to load the example test data.
 
