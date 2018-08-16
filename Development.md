@@ -62,8 +62,6 @@ It also contains the following noteworthy JavaSript files:
 * [src/store.js](../../ogdd/blob/master/src/store.js): configures the Redux store 
 * [src/global-styles.js](../../ogdd/blob/master/src/global-styles.js): defines global application styles, includes normalize.css for styled components
 
-The generated code documentation can be viewed online on [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
-
 In addition there are folders for graphics and text:
 
 * [src/assets/](../../ogdd/blob/master/src/assets/): application graphics
