@@ -108,6 +108,24 @@ The data endpoints both for API (path and resource Ids) and CSV requests are con
 Once the route is updated, 
 [src/index.js](../../ogdd/blob/master/src/index.js) will load the relevant path component, and also update the store which in turn will trigger any connected components and their children to re-render. 
 
+*** Data mappings
+
+All data mappings, including specific record IDs or other values, are mapped in the application [constants](../../ogdd/blob/master/src/containers/App/constants.js).
+
+In particular it assumes the following (see also [Charts & indicators](Charts-&-indicators):
+
+* the subject id for the default subject "All of Government": `DEFAULT_SUBJECT_ID = 'all';`
+* the focus area indicator ids: `FOCUSAREA_INDICATOR_IDS = [ 'fa1', 'fa2', 'fa3', 'fa4', 'fa5', 'fa6' ];`
+* the data services indicator ids: 
+  * `HOW_ID: 'q03'`
+  * `STANDARDS_ID: 'q05'`
+  * `SERVICES_ID: 'q04'`
+* the data assets indicator ids: 
+  * `ASSETS_ID: 'assets'`
+  * `MACHINEREADABLE_ID: 'assets_machinereadable'`
+  * `NZGOAL_ID: 'assets_nzgoal'`
+* survey question answer values: `['yes', 'developing', 'like_to', 'not_sure', 'not_warranted', 'no', 'not_stated']`
+
 ***
 
 ## Integration
