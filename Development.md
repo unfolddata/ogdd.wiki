@@ -128,5 +128,24 @@ In particular it assumes the following (see also [Charts & indicators](Charts-&-
 
 ***
 
+## Assets
+
+All graphics are being inlined and become part of the single application bundle to minimise dependencies. 
+
+SVG graphics are not being loaded as base64 image source strings as content security policy prevents loading `data:` sources. Instead they are being 
+
+* inlined (as required for multi-color graphics) with React components using https://github.com/kossnocorp/desvg
+* or provided by compound path objects as application [constants](../../ogdd/blob/master/src/containers/App/constants.js) allowing for variable styling (providing a `fill` colour) 
+
+***
+
+## Text
+
+Formattable text is provided as markdown files that are being parsed and inserted as `dangerouslySettingInnerHtml` HTML and thus packaged into the single application bundle.
+
+All other text fields are being defined referred to by JSON object key and located in a single file for ease of maintainability (see also [Text](Text)).
+
+***
+
 ## Integration
 
