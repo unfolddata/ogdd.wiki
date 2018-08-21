@@ -151,8 +151,7 @@ All other text fields are being defined referred to by JSON object key and locat
 
 As the distributable application bundles all graphics and styles the integration is very straightforward:
 
-1. Reference application bundle: `<script type="text/javascript" src="path/to/index.js"></script></body>
-</html>`
+1. Reference application bundle: `<script type="text/javascript" src="path/to/index.js"></script>`
 2. In your template or HTML file create a tag with id 'oggd-root': `<div id="ogdd-root"></div>`
 3. Done =)
 
