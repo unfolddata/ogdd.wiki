@@ -149,3 +149,27 @@ All other text fields are being defined referred to by JSON object key and locat
 
 ## Integration
 
+As the distributable application bundles all graphics and styles the integration is very straightforward:
+
+1. Reference application bundle: `<script type="text/javascript" src="path/to/index.js"></script></body>
+</html>`
+2. In your template or HTML file create a tag with id 'oggd-root': `<div id="ogdd-root"></div>`
+3. Done =)
+
+However there are a few issues that can arise, especially with content security policies or global _leaky_ styles in place (see also issues labeled [integration](../../ogdd/issues?q=is%3Aissue+label%3Aintegration)):
+
+### White-list font 
+
+Please make sure the Google font 'Barlow' is white-listed (set in [global-styles](../../ogdd/blob/master/src/global-styles.js))
+
+### Beware of those leaky styles
+
+Please make sure to override any parent global styles without scope (defined in the parent app) to prevent the parent app messing up the OGDD styles.
+
+Also make sure to prefix any OGDD global-styles](../../ogdd/blob/master/src/global-styles.js) with the `#ogdd-root` selector to prevent messing with the parent app
+
+
+
+
+
+  
