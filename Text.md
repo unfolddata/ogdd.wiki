@@ -15,7 +15,7 @@ A markdown text file is available for each chart component description (displaye
 - [insights.md](../../ogdd/blob/master/src/text/insights.md): key insights component description
 - [data-assets.md](../../ogdd/blob/master/src/text/data-assets.md): data assets component description
 - [data-servcies.md](../../ogdd/blob/master/src/text/data-services.md): data services component description
-- [about.md](../../ogdd/blob/master/src/text/about.md): about page content
+- [about.md](../../ogdd/blob/master/src/text/about.md): about page content. Please note: for alignment with the sidebar content it is recommended to start with an "h3" heading (markdown: `### Title`)
 - [about-aside.md](../../ogdd/blob/master/src/text/about-aside.md): about page sidebar content
 
 These pages support markdown which means that basic formatting options and links are supported. Common formatting options are
