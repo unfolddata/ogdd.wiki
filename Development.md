@@ -110,7 +110,7 @@ The data endpoints both for API (path and resource Ids) and CSV requests are con
 Once the route is updated, 
 [src/index.js](../../ogdd/blob/master/src/index.js) will load the relevant path component, and also update the store which in turn will trigger any connected components and their children to re-render. 
 
-*** Data mappings
+### Data mappings
 
 All data mappings, including specific record IDs or other values, are mapped in the application [constants](../../ogdd/blob/master/src/containers/App/constants.js).
 
