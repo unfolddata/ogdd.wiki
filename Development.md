@@ -114,7 +114,7 @@ Once the route is updated,
 
 All data mappings, including specific record IDs or other values, are mapped in the application [constants](../../ogdd/blob/master/src/containers/App/constants.js).
 
-In particular it assumes the following (see also [Charts & indicators](Charts-&-indicators):
+In particular it assumes the following (see also [Charts & indicators](Charts-&-indicators)):
 
 * the subject id for the default subject "All of Government": `DEFAULT_SUBJECT_ID = 'all';`
 * the focus area indicator ids: `FOCUSAREA_INDICATOR_IDS = [ 'fa1', 'fa2', 'fa3', 'fa4', 'fa5', 'fa6' ];`
