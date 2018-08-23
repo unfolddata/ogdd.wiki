@@ -77,8 +77,9 @@ Here is an overview of all application labels
 |`component.surveyInformation.aboutLink.before`| text before about link in sidebar |
 |`component.surveyInformation.aboutLink.after`| text after about link in sidebar |
 |`screenreader.navActive`| screenreader notification: announcing current page |
-|`screenreader.navActive`| screenreader notification: announcing current page |
-|`screenreader.navActive`| screenreader notification: announcing current page |
+|`screenreader.dataRequested`| screenreader notification: announcing data requested |
+|`screenreader.dataLoaded`| screenreader notification: announcing data loaded |
+|`screenreader.dataLoadError`| screenreader notification: announcing data loading error |
 |`screenreader.navigationOccured`| screenreader notification: announcing page navigation |
 |`screenreader.navigationQueryUpdated`| screenreader notification: announcing other view change, eg selected survey or selected agency |
 |`screenreader.skipToContent`| skip to content button label |
