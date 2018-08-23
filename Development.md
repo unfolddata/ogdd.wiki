@@ -41,7 +41,9 @@ The product bundle will be located in the [dist/](../../ogdd/tree/master/dist) f
 
 `yarn run doc`/`npm run doc`
 
-The generated code documentation will be located in the [styleguide/](../../ogdd/tree/master/styleguide) folder and can be viewed online using [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html)
+The generated code documentation will be located in the [styleguide/](../../ogdd/tree/master/styleguide) folder and can be viewed online using [RawGit](https://rawgit.com/unfolddata/ogdd/master/styleguide/index.html).
+
+Before producing the styleguide, the above command will also produce and include documentation using [documentation.js](https://documentation.js.org) for those functions that are not React components (in particular index.js, Redux functions, utility functions). See [styleguide.config.js](../../ogdd/tree/master/styleguide.config.js) for how the different parts are pieced together.
 
 ***
 
