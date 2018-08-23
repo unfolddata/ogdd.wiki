@@ -36,6 +36,9 @@ Here is an overview of all application labels
 | Label key | Description |
 |--|--|
 |`app.title`| the application title used as 'alt' image tag and link text for header logo |
+|`app.loading`| the loading text |
+|`app.sorry`| title message (shown with loadErrors) |
+|`app.loadErrors`| message when one or more loading errors occured |
 |`button.readMore`| the button label for the 'show more' button used only on small screens to show hidden page descriptions |
 |`answers.not_stated`| default value for survey question answer 'Not stated' that is also automatically inferred when given given answers not add up to 100% (within tolerance) |
 |`labelNotFound`| fallback label text should the application reference a label that is not defined here (eg when a line in labels.json file is accidentally deleted) |
@@ -73,6 +76,8 @@ Here is an overview of all application labels
 |`component.surveyInformation.current`| text between agency count and survey year `{no} ... {year}` |
 |`component.surveyInformation.aboutLink.before`| text before about link in sidebar |
 |`component.surveyInformation.aboutLink.after`| text after about link in sidebar |
+|`screenreader.navActive`| screenreader notification: announcing current page |
+|`screenreader.navActive`| screenreader notification: announcing current page |
 |`screenreader.navActive`| screenreader notification: announcing current page |
 |`screenreader.navigationOccured`| screenreader notification: announcing page navigation |
 |`screenreader.navigationQueryUpdated`| screenreader notification: announcing other view change, eg selected survey or selected agency |
