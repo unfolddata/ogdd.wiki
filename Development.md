@@ -83,7 +83,7 @@ The generated code documentation as raw HTML files. See [RawGit](https://rawgit.
 
 *** 
 
-## Processes
+## Patterns
 
 ### Entry point
 
