@@ -167,7 +167,7 @@ Please make sure the Google font 'Barlow' is white-listed (set in [global-styles
 
 Please make sure to override any parent global styles without scope (defined in the parent app) to prevent the parent app messing up the OGDD styles.
 
-Also make sure to prefix any OGDD global-styles](../../ogdd/blob/master/src/global-styles.js) with the `#ogdd-root` selector to prevent messing with the parent app
+Also make sure to prefix any OGDD [global-styles](../../ogdd/blob/master/src/global-styles.js) with the `#ogdd-root` selector to prevent messing with the parent app
 
 
 
